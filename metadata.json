@@ -1,0 +1,6 @@
+{
+  "name": "Lettre d'Amour",
+  "description": "Une expérience interactive romantique et poétique avec enveloppe 3D, jeux interactifs, animations fluides et galerie de souvenirs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
